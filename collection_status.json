@@ -1,11 +1,9 @@
 {
-  "checked_at": "2026-12-03T02:56:30+09:00",
+  "checked_at": "2026-12-04T20:21:58+09:00",
   "store_id": "yamakishi",
   "source_url": "https://www.yamakishi.co.jp/news/kawakita",
   "publication_mode": "candidate_only",
   "auto_publish": false,
-  "status": "candidates_ready",
-  "image_count": 2,
-  "candidate_count": 2,
-  "robots_status": "robots_absent_404"
+  "status": "collection_stopped",
+  "reason": "flyer_period_requires_review"
 }
