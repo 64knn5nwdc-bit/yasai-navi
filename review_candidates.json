@@ -1,51 +1,51 @@
 {
   "schema_version": 2,
-  "last_success_at": "2026-12-11T20:51:34+09:00",
+  "last_success_at": "2026-12-14T19:21:26+09:00",
   "warning": "UNVERIFIED OCR HINTS. Never use as prices or product sale dates.",
   "robots_status": "robots_absent_404",
   "images": [
     {
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_omote.jpg",
-      "sha256": "0b4174724a97f7652c4f3e51874ff78d3f708e6c1203698a23ebed0f39c17260",
-      "width": 1606,
-      "height": 2255,
+      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1215_kawakita_omote.jpg",
+      "sha256": "a092c434f333b6d6621cf75c76126e8b92f69c0d50ea7ee816ec3501c2d05510",
+      "width": 2256,
+      "height": 1606,
       "flyer_period": {
-        "start": "2026-12-11",
-        "end": "2026-12-14",
+        "start": "2026-12-15",
+        "end": "2026-12-17",
         "kind": "flyer_metadata_not_product_sale_dates"
       },
       "ocr_product_hints": 3
     },
     {
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_ura.jpg",
-      "sha256": "ce41fe86e7311f5bb89f458dc61e6b18c36512087e5e359ed166151cc9651dab",
-      "width": 1606,
-      "height": 2255,
+      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1215_shoku_ura.jpg",
+      "sha256": "82df151d4e4304e157df0f876b558a74bb24aa44b53214dc30d7868f65e3e079",
+      "width": 2256,
+      "height": 1606,
       "flyer_period": {
-        "start": "2026-12-11",
-        "end": "2026-12-14",
+        "start": "2026-12-15",
+        "end": "2026-12-17",
         "kind": "flyer_metadata_not_product_sale_dates"
       },
-      "ocr_product_hints": 3
+      "ocr_product_hints": 0
     }
   ],
   "candidates": [
     {
-      "id": "c68fc17088a3a38fa74640e2",
+      "id": "4f06bbf253cc16cda75c897e",
       "store_id": "yamakishi",
       "vegetable_hint": "daikon",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_omote.jpg",
-      "image_sha256": "0b4174724a97f7652c4f3e51874ff78d3f708e6c1203698a23ebed0f39c17260",
+      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1215_kawakita_omote.jpg",
+      "image_sha256": "a092c434f333b6d6621cf75c76126e8b92f69c0d50ea7ee816ec3501c2d05510",
       "ocr_mode": 11,
       "bbox": [
-        98,
-        885,
-        39,
-        32
+        499,
+        142,
+        225,
+        39
       ],
-      "ocr_confidence": 92.7,
+      "ocr_confidence": 24.79,
       "match_method": "exact_text",
-      "evidence_hint": "大根",
+      "evidence_hint": "大根ロングスティック",
       "review_status": "unverified",
       "price_yen": null,
       "unit": null,
@@ -60,50 +60,21 @@
       ]
     },
     {
-      "id": "0972f3545e2376033793ac49",
+      "id": "0c0b55ab2bebe5a653ce6ed9",
       "store_id": "yamakishi",
-      "vegetable_hint": "negi",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_omote.jpg",
-      "image_sha256": "0b4174724a97f7652c4f3e51874ff78d3f708e6c1203698a23ebed0f39c17260",
+      "vegetable_hint": "spinach",
+      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1215_kawakita_omote.jpg",
+      "image_sha256": "a092c434f333b6d6621cf75c76126e8b92f69c0d50ea7ee816ec3501c2d05510",
       "ocr_mode": 11,
       "bbox": [
-        837,
-        885,
-        59,
-        31
-      ],
-      "ocr_confidence": 87.59,
-      "match_method": "exact_text",
-      "evidence_hint": "白ねぎ",
-      "review_status": "unverified",
-      "price_yen": null,
-      "unit": null,
-      "valid_from": null,
-      "valid_until": null,
-      "review_required": [
-        "product_price_association",
-        "tax_included_price",
-        "quantity_unit",
-        "product_sale_dates_and_times",
-        "purchase_conditions"
-      ]
-    },
-    {
-      "id": "0379046382d6fbe14fe53acb",
-      "store_id": "yamakishi",
-      "vegetable_hint": "onion",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_omote.jpg",
-      "image_sha256": "0b4174724a97f7652c4f3e51874ff78d3f708e6c1203698a23ebed0f39c17260",
-      "ocr_mode": 11,
-      "bbox": [
-        218,
-        1795,
-        95,
-        32
+        1971,
+        593,
+        188,
+        48
       ],
       "ocr_confidence": 0.0,
       "match_method": "exact_text",
-      "evidence_hint": "玉ねぎ大対",
+      "evidence_hint": "合わせほうれん草",
       "review_status": "unverified",
       "price_yen": null,
       "unit": null,
@@ -118,79 +89,21 @@
       ]
     },
     {
-      "id": "ae67a3731659c95b6248c2dc",
+      "id": "cb670d4e27c47a174e9b8b72",
       "store_id": "yamakishi",
-      "vegetable_hint": "tomato",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_ura.jpg",
-      "image_sha256": "ce41fe86e7311f5bb89f458dc61e6b18c36512087e5e359ed166151cc9651dab",
+      "vegetable_hint": "cabbage",
+      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1215_kawakita_omote.jpg",
+      "image_sha256": "a092c434f333b6d6621cf75c76126e8b92f69c0d50ea7ee816ec3501c2d05510",
       "ocr_mode": 11,
       "bbox": [
-        1050,
-        860,
-        31,
-        12
+        798,
+        872,
+        76,
+        19
       ],
-      "ocr_confidence": 77.76,
+      "ocr_confidence": 86.5,
       "match_method": "exact_text",
-      "evidence_hint": "トマト",
-      "review_status": "unverified",
-      "price_yen": null,
-      "unit": null,
-      "valid_from": null,
-      "valid_until": null,
-      "review_required": [
-        "product_price_association",
-        "tax_included_price",
-        "quantity_unit",
-        "product_sale_dates_and_times",
-        "purchase_conditions"
-      ]
-    },
-    {
-      "id": "11d14663d0275dc54aaabf2d",
-      "store_id": "yamakishi",
-      "vegetable_hint": "carrot",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_ura.jpg",
-      "image_sha256": "ce41fe86e7311f5bb89f458dc61e6b18c36512087e5e359ed166151cc9651dab",
-      "ocr_mode": 11,
-      "bbox": [
-        332,
-        1337,
-        84,
-        31
-      ],
-      "ocr_confidence": 0.0,
-      "match_method": "exact_text",
-      "evidence_hint": "にんじん便",
-      "review_status": "unverified",
-      "price_yen": null,
-      "unit": null,
-      "valid_from": null,
-      "valid_until": null,
-      "review_required": [
-        "product_price_association",
-        "tax_included_price",
-        "quantity_unit",
-        "product_sale_dates_and_times",
-        "purchase_conditions"
-      ]
-    },
-    {
-      "id": "cf3973f561d9fb2206d4c918",
-      "store_id": "yamakishi",
-      "vegetable_hint": "hakusai",
-      "source_url": "https://www.yamakishi.co.jp/news/wp-content/uploads/2026/12/1211_kawakita_ura.jpg",
-      "image_sha256": "ce41fe86e7311f5bb89f458dc61e6b18c36512087e5e359ed166151cc9651dab",
-      "ocr_mode": 11,
-      "bbox": [
-        999,
-        1337,
-        149,
-        31
-      ],
-      "ocr_confidence": 0.0,
-      "match_method": "exact_text",
-      "evidence_hint": "時芋白菜玉売り",
+      "evidence_hint": "キャベツ",
       "review_status": "unverified",
       "price_yen": null,
       "unit": null,
